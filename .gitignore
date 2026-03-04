@@ -1,0 +1,8 @@
+# Claude Code local settings
+.claude/
+
+# Evaluation workspace (development artifacts)
+munger-inversion-workspace/
+
+# OS files
+.DS_Store

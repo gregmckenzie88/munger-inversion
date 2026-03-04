@@ -1,0 +1,23 @@
+{
+  "skill_name": "munger-inversion",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I'm building a REST API with Node.js and PostgreSQL for a multi-tenant SaaS app. Users can upload CSV files that get parsed and stored. Planning to deploy on AWS ECS with RDS. Can you help me think through what could go wrong?",
+      "expected_output": "Structured failure analysis covering multi-tenancy isolation, CSV parsing edge cases, deployment risks, and data security, with specific safeguards for each",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "We need to migrate our monolith's user authentication from session-based to JWT tokens. About 50k active users, can't have downtime. What failure modes should I be worried about?",
+      "expected_output": "Failure analysis covering token security, migration rollback, session invalidation gaps, zero-downtime risks, and backward compatibility, with actionable safeguards",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I'm adding a Stripe integration for subscription billing to our existing Rails app. Need to handle plan upgrades, downgrades, and failed payments. Help me identify the risks.",
+      "expected_output": "Failure analysis covering webhook reliability, idempotency, proration edge cases, failed payment handling, and financial data integrity, with specific safeguards",
+      "files": []
+    }
+  ]
+}
